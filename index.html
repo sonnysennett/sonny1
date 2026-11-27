@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+    <section id="login" aria-labelledby="login-title">
+        <h1 id="login-title">Login</h1>
+
+        <form id="loginForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </section>
+
+    <section id="registration" aria-labelledby="registration-title" hidden>
+        <h1 id="registration-title">Student Registration</h1>
+
+        <form id="studentForm">
+            <label for="name">Student Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter student name" required><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter email address" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" placeholder="Enter age">
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter 10 digit phone number">
+
+            <label for="dob">DOB:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label for="dept">Department:</label>
+            <select id="dept" name="department" required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>MECH</option>
+                <option>CIVIL</option>
+            </select>
+
+            <label for="event">Event:</label>
+            <select id="event" name="event" required>
+                <option value="">Select Event</option>
+                <option>Web Design</option>
+                <option>Code Debugging</option>
+                <option>Paper Presentation</option>
+                <option>Quiz Competition</option>
+                <option>Project Expo</option>
+            </select>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" placeholder="Enter address" required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="success" role="status" aria-live="polite"></p>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
